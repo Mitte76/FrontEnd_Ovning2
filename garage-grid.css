@@ -1,13 +1,37 @@
+h1 {
+  color: #863ea5;
+  text-align: center;
+}
+
 .garage-container {
+  background-color: #130436;
 }
 
 .grid-garage {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
 }
 
 .roadway {
+  height: 400px;
+  background-color: #3e2871;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  color: white;
+  border-left: 2px dashed white;
+  border-right: 2px dashed white;
 }
 
 .parking-spot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: lightgray;
+  border: 2px solid darkgray;
 }
 
 .spot-1 {
