@@ -4,18 +4,18 @@ h1 {
 }
 
 .garage-container {
-  background-color: #130436;
+  background-color: #0f172a;
   padding: 10px;
   border: 2px solid #863ea5;
   border-radius: 12px;
-  padding: 10px;
+  padding: 16px;
 }
 
 .grid-garage {
   display: grid;
   grid-template-columns: 1fr 1.2fr 1fr;
   gap: 10px;
-  background-color: #341758;
+  background-color: #1e293b;
   border: 2px solid #939393;
   border-radius: 10px;
   padding: 10px;
@@ -23,22 +23,22 @@ h1 {
 
 .roadway {
   height: 400px;
-  background-color: #3e2871;
+  background-color: #0f172a;
   display: flex;
   align-items: center;
   justify-content: center;
   grid-column: 2;
   grid-row: 1 / span 3;
   color: white;
-  border-left: 2px dashed white;
-  border-right: 2px dashed white;
+  border-left: 4px dashed white;
+  border-right: 4px dashed white;
 }
 
 .parking-spot {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: lightgray;
+  background-color: #334155;
   border: 2px solid darkgray;
 }
 
@@ -59,6 +59,7 @@ h1 {
 }
 
 .vip-limo {
+  background-color: #3b0764;
   grid-column: 3;
   grid-row: 2 / span 2;
   font-size: min(44px, 27.5cqi);
