@@ -5,12 +5,20 @@ h1 {
 
 .garage-container {
   background-color: #130436;
+  padding: 10px;
+  border: 2px solid #863ea5;
+  border-radius: 12px;
+  padding: 10px;
 }
 
 .grid-garage {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1.2fr 1fr;
   gap: 10px;
+  background-color: #341758;
+  border: 2px solid #939393;
+  border-radius: 10px;
+  padding: 10px;
 }
 
 .roadway {
@@ -35,16 +43,23 @@ h1 {
 }
 
 .spot-1 {
+  font-size: min(44px, 27.5cqi);
 }
 
 .spot-2 {
+  font-size: min(44px, 27.5cqi);
 }
 
 .spot-3 {
+  font-size: min(44px, 27.5cqi);
 }
 
 .spot-4 {
+  font-size: min(44px, 27.5cqi);
 }
 
 .vip-limo {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+  font-size: min(44px, 27.5cqi);
 }
