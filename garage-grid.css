@@ -1,27 +1,30 @@
 h1 {
   color: #863ea5;
   text-align: center;
-  font-size: clamp(1rem, 5vw, 2rem);
+  font-size: clamp(1rem, 3vw, 2rem);
+}
+
+body {
+  container-type: inline-size;
 }
 
 .garage-container {
   background-color: #0f172a;
-  padding: 10px;
-  border-radius: 16px;
+  border-radius: clamp(1px, 1cqi, 16px);
   padding: 16px;
+  container-type: inline-size;
 }
 
 .grid-garage {
-  aspect-ratio: 5 / 2;
+  aspect-ratio: 6 / 2;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr);
   grid-template-rows: repeat(3, minmax(0, 1fr));
-  container-type: inline-size;
   gap: clamp(1px, 1cqi, 10px);
   padding: clamp(1px, 1cqi, 10px);
   background-color: #1e293b;
-  border: clamp(1px, 0.5cqi, 4px) solid #939393;
-  border-radius: 16px;
+  border: clamp(1px, 0.3cqi, 4px) solid #939393;
+  border-radius: clamp(1px, 1cqi, 16px);
   container-type: inline-size;
 }
 
@@ -48,9 +51,10 @@ h1 {
   align-items: center;
   justify-content: center;
   background-color: #334155;
-  border: clamp(1px, 0.5cqi, 4px) solid darkgray;
-  border-radius: 10px;
-  font-size: min(44px, 4cqi);
+  border: clamp(1px, 0.3cqi, 4px) solid darkgray;
+  border-radius: clamp(1px, 1cqi, 10px);
+
+  font-size: min(64px, 5cqi);
 }
 
 .spot-1 {
@@ -79,6 +83,6 @@ h1 {
   grid-row: 2 / span 2;
   box-sizing: border-box;
   align-self: center;
-  font-size: min(44px, 4cqi);
+  font-size: min(64px, 6cqi);
   white-space: nowrap;
 }
