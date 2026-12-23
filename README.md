@@ -5,6 +5,8 @@
 Öva på tvådimensionell layout med CSS Grid genom att placera parkeringsplatser,
 bilar och en körbana i ett parkeringsgarage.
 
+![Parkeringsgarage med fem fordon och en körbana](image.png)
+
 ## Filer
 
 - `övning2.html` innehåller HTML-strukturen och länkar till `garage-grid.css`.
